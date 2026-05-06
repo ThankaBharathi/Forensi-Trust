@@ -9,7 +9,7 @@ def get_cmu_keystroke_data(data_dir="data"):
     if os.path.exists(csv_path):
         return pd.read_csv(csv_path)
 
-    url = "http://www.cs.cmu.edu/~keystroke/DSL-StrongPassword.csv"
+    url = "http://www.cs.cmu.edu/~keystroke/DSL-StrongPasswordData.csv"
     try:
         response = requests.get(url, timeout=10)
         response.raise_for_status()
